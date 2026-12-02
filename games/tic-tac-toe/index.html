@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+    <title>ANSH TIC TAC TOE — Ultimate Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Ansh Tic Tac Toe home">
+                <span class="brand-mark">A<span>×</span></span>
+                <span><strong>ANSH<span class="brand-accent">PLAY</span></strong><small>THE ULTIMATE TIC TAC TOE</small></span>
+            </a>
+            <div class="top-actions">
+                <span class="online-pill"><i></i> READY TO PLAY</span>
+                <button class="icon-button" id="soundToggle" type="button" aria-label="Toggle sound" title="Toggle sound">♫</button>
+            </div>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">THINK • PLAY • WIN</p>
+            <h1>Make your <span>move.</span></h1>
+            <p class="intro-copy">A classic game, upgraded with a modern arcade feel.</p>
+        </section>
+
+        <section class="game-layout">
+            <div class="game-panel">
+                <div class="game-toolbar">
+                    <div>
+                        <span class="eyebrow">GAME MODE</span>
+                        <div class="mode-switch" role="group" aria-label="Game mode">
+                            <button class="mode-button active" data-mode="local" type="button">2 Players</button>
+                            <button class="mode-button" data-mode="computer" type="button">Vs Computer</button>
+                        </div>
+                    </div>
+                    <div class="difficulty-wrap hidden" id="difficultyWrap">
+                        <label for="difficulty">DIFFICULTY</label>
+                        <select id="difficulty">
+                            <option value="easy">Easy</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="status-card" aria-live="polite">
+                    <div class="turn-symbol" id="turnSymbol">X</div>
+                    <div class="status-copy">
+                        <strong id="statusTitle">Player X's turn</strong>
+                        <span id="statusSubtitle">Choose an empty square to play</span>
+                    </div>
+                    <span class="turn-dot"></span>
+                </div>
+
+                <div class="board-wrap">
+                    <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+                        <button class="cell" data-index="0" role="gridcell" aria-label="Row 1, column 1"></button>
+                        <button class="cell" data-index="1" role="gridcell" aria-label="Row 1, column 2"></button>
+                        <button class="cell" data-index="2" role="gridcell" aria-label="Row 1, column 3"></button>
+                        <button class="cell" data-index="3" role="gridcell" aria-label="Row 2, column 1"></button>
+                        <button class="cell" data-index="4" role="gridcell" aria-label="Row 2, column 2"></button>
+                        <button class="cell" data-index="5" role="gridcell" aria-label="Row 2, column 3"></button>
+                        <button class="cell" data-index="6" role="gridcell" aria-label="Row 3, column 1"></button>
+                        <button class="cell" data-index="7" role="gridcell" aria-label="Row 3, column 2"></button>
+                        <button class="cell" data-index="8" role="gridcell" aria-label="Row 3, column 3"></button>
+                    </div>
+                    <div class="win-line" id="winLine"></div>
+                </div>
+
+                <div class="game-actions">
+                    <button class="secondary-button" id="undoButton" type="button">↶ <span>Undo</span></button>
+                    <button class="primary-button" id="resetButton" type="button">⟳ <span>Reset round</span></button>
+                </div>
+                <p class="keyboard-hint">TIP: You can play using your mouse, touch screen or keyboard (1–9).</p>
+            </div>
+
+            <aside class="sidebar">
+                <section class="side-card score-card">
+                    <div class="side-heading"><div><span class="eyebrow">MATCH SCORE</span><h2>Scoreboard</h2></div><span class="trophy">✦</span></div>
+                    <div class="score-row">
+                        <div class="player-label"><span class="player-token x-token">X</span><div><strong>Player X</strong><small id="xName">First player</small></div></div>
+                        <strong class="score-number" id="xScore">0</strong>
+                    </div>
+                    <div class="score-divider"></div>
+                    <div class="score-row">
+                        <div class="player-label"><span class="player-token o-token">O</span><div><strong id="oPlayerName">Player O</strong><small id="oName">Second player</small></div></div>
+                        <strong class="score-number" id="oScore">0</strong>
+                    </div>
+                    <div class="score-divider"></div>
+                    <div class="draw-row"><span>Draws</span><strong id="drawScore">0</strong></div>
+                    <button class="text-button" id="resetScores" type="button">Reset all scores</button>
+                </section>
+
+                <section class="side-card">
+                    <div class="side-heading"><div><span class="eyebrow">HOW TO PLAY</span><h2>Quick rules</h2></div><span class="rules-icon">☷</span></div>
+                    <ul class="rules-list">
+                        <li><span>01</span> Take turns placing X and O.</li>
+                        <li><span>02</span> Match three symbols in a row.</li>
+                        <li><span>03</span> Win horizontally, vertically or diagonally.</li>
+                    </ul>
+                </section>
+
+                <section class="side-card mini-card">
+                    <span class="eyebrow">YOUR ARCADE</span>
+                    <p>Every move counts.<br><strong>Make it legendary.</strong></p>
+                    <div class="mini-decoration">× <b>○</b> ×</div>
+                </section>
+            </aside>
+        </section>
+
+        <footer class="footer">
+            <span>ANSH PLAY</span>
+            <span>CREATED BY ANSH PANDEY · © 2026</span>
+        </footer>
+    </main>
+
+    <div class="result-overlay hidden" id="resultOverlay" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+        <div class="result-modal">
+            <div class="confetti-icon" id="resultIcon">✦</div>
+            <p class="eyebrow">ROUND COMPLETE</p>
+            <h2 id="resultTitle">Player X wins!</h2>
+            <p id="resultMessage">Brilliant move. Ready for another round?</p>
+            <button class="primary-button modal-button" id="playAgain" type="button">Play again <span>→</span></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

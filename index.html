@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0b">
+  <meta name="description" content="ANSH ARCADE — a collection of seven free browser games.">
+  <title>ANSH ARCADE — Play Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ANSH ARCADE home"><span class="brand-mark">A<span>+</span></span><span>ANSH<span class="brand-light"> ARCADE</span></span></a>
+    <nav class="nav-links"><a href="#games">Games</a><a href="#about">About</a></nav>
+    <div class="top-actions"><span class="live-dot"></span><span class="online-label">ARCADE ONLINE</span><button class="icon-btn" id="soundToggle" aria-label="Toggle sound" title="Toggle sound">♫</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT HIGH SCORE STARTS HERE</div>
+        <h1>PLAY BEYOND<br><span class="outline-text">LIMITS.</span></h1>
+        <p class="hero-desc">Seven games. One arcade. Zero downloads.<br>Pick your challenge and make your mark.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#games">Explore games <span>↗</span></a><div class="hero-note"><span class="pulse-dot"></span> FREE TO PLAY · IN YOUR BROWSER</div></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative arcade illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><div class="core-inner"><span class="core-symbol">A</span><span class="core-caption">INSERT<br>COIN</span></div></div>
+        <div class="float-chip chip-top"><span class="chip-icon">✦</span><span><b>PLAYER 01</b><small>READY TO PLAY</small></span></div>
+        <div class="float-chip chip-bottom"><span class="chip-score">+999</span><span><b>HIGH SCORE</b><small>MAKE IT YOURS</small></span></div>
+        <div class="art-cross cross-one">＋</div><div class="art-cross cross-two">✳</div>
+      </div>
+      <div class="hero-index"><span>01 / 07</span><span class="index-rule"></span><span>THE ARCADE COLLECTION</span></div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>07</strong><span>ARCADE GAMES</span></div><div><strong>∞</strong><span>REPLAY VALUE</span></div><div><strong>00</strong><span>DOWNLOADS NEEDED</span></div><div class="stats-tag">BUILT FOR THE<br><b>LOVE OF PLAY.</b></div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE GAME LIBRARY</div><h2>Choose your <span>game.</span></h2></div><div class="library-meta"><span class="live-dot"></span> 07 GAMES AVAILABLE</div></div>
+      <div class="filter-row"><div class="filters" id="filters"><button class="filter active" data-filter="all">All games <span>07</span></button><button class="filter" data-filter="arcade">Arcade</button><button class="filter" data-filter="puzzle">Puzzle</button><button class="filter" data-filter="classic">Classic</button></div><label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Find a game..." autocomplete="off"></label></div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card featured-card" data-category="arcade classic" data-name="snake game">
+          <div class="card-art snake-art"><div class="art-label">01 / CLASSIC</div><div class="snake-visual"><i></i><i></i><i></i><i></i><i></i><b></b></div><span class="pixel-food"></span><span class="art-coords">10×10 GRID</span></div>
+          <div class="card-info"><div><span class="game-type">ARCADE · CLASSIC</span><h3>Snake Game</h3><p>Eat, grow, and don't bite your own tail.</p></div><button class="play-btn" data-game="snake" aria-label="Play Snake Game">↗</button></div>
+        </article>
+        <article class="game-card" data-category="arcade" data-name="space shooter">
+          <div class="card-art space-art"><div class="art-label">02 / ACTION</div><div class="space-stars"></div><div class="ship-visual">▲</div><div class="enemy enemy-a">◆</div><div class="enemy enemy-b">◆</div><div class="laser"></div><span class="art-coords">DEFEND THE GALAXY</span></div>
+          <div class="card-info"><div><span class="game-type">ARCADE · ACTION</span><h3>Space Shooter</h3><p>Defend your ship. Clear the incoming wave.</p></div><button class="play-btn" data-game="space" aria-label="Play Space Shooter">↗</button></div>
+        </article>
+        <article class="game-card" data-category="puzzle" data-name="2048 puzzle">
+          <div class="card-art puzzle-art"><div class="art-label">03 / THINK</div><div class="tile-board"><i>2</i><i>4</i><i>8</i><i>16</i><i>32</i><i>64</i><i></i><i>128</i><i></i></div><span class="art-coords">MERGE THE NUMBERS</span></div>
+          <div class="card-info"><div><span class="game-type">PUZZLE · STRATEGY</span><h3>2048 Puzzle</h3><p>Combine matching tiles. Reach the 2048 tile.</p></div><button class="play-btn" data-game="2048" aria-label="Play 2048 Puzzle">↗</button></div>
+        </article>
+        <article class="game-card" data-category="arcade classic" data-name="flappy bird">
+          <div class="card-art flappy-art"><div class="art-label">04 / SKILL</div><div class="flappy-sun"></div><div class="bird-visual">◆</div><div class="pipe pipe-top"></div><div class="pipe pipe-bottom"></div><span class="art-coords">TAP TO FLY</span></div>
+          <div class="card-info"><div><span class="game-type">ARCADE · SKILL</span><h3>Flappy Flight</h3><p>Find your rhythm and fly through the gaps.</p></div><button class="play-btn" data-game="flappy" aria-label="Play Flappy Flight">↗</button></div>
+        </article>
+        <article class="game-card" data-category="puzzle classic" data-name="memory match">
+          <div class="card-art memory-art"><div class="art-label">05 / MEMORY</div><div class="memory-cards"><i>✦</i><i>◈</i><i>✦</i><i>?</i><i>●</i><i>?</i></div><span class="art-coords">FIND THE PAIRS</span></div>
+          <div class="card-info"><div><span class="game-type">PUZZLE · MEMORY</span><h3>Memory Match</h3><p>Flip the cards and match every pair.</p></div><button class="play-btn" data-game="memory" aria-label="Play Memory Match">↗</button></div>
+        </article>
+        <article class="game-card" data-category="classic puzzle" data-name="ansh tic tac toe tic tac toe noughts crosses">
+          <div class="card-art ttt-art"><div class="art-label">07 / SIGNATURE</div><div class="ttt-board"><i>X</i><i></i><i>O</i><i></i><i>X</i><i></i><i>O</i><i></i><i>X</i></div><span class="art-coords">THINK · PLAY · WIN</span></div>
+          <div class="card-info"><div><span class="game-type">CLASSIC · STRATEGY</span><h3>ANSH TIC TAC TOE</h3><p>Play a friend or challenge the computer.</p></div><button class="play-btn" data-game="tictactoe" aria-label="Play ANSH TIC TAC TOE">↗</button></div>
+        </article>
+        <article class="game-card" data-category="arcade classic" data-name="brick breaker">
+          <div class="card-art brick-art"><div class="art-label">06 / RETRO</div><div class="brick-wall"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="brick-ball"></div><div class="brick-paddle"></div><span class="art-coords">BREAK THE WALL</span></div>
+          <div class="card-info"><div><span class="game-type">ARCADE · RETRO</span><h3>Brick Breaker</h3><p>Keep the ball alive. Smash every brick.</p></div><button class="play-btn" data-game="brick" aria-label="Play Brick Breaker">↗</button></div>
+        </article>
+      </div>
+      <div class="no-results" id="noResults" hidden>No games found. Try another search.</div>
+    </section>
+
+    <section class="manifesto" id="about"><div class="manifesto-mark">A<span>+</span></div><div><div class="eyebrow"><span class="eyebrow-line"></span> THE ARCADE SPIRIT</div><h2>Made to play.<br><span>Built to replay.</span></h2></div><p>ANSH ARCADE brings timeless games and quick challenges into one clean, modern space. No installs, no accounts — just press play and enjoy the game.</p><div class="manifesto-stamp">PRESS<br><b>PLAY</b><br>REPEAT ↗</div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">A<span>+</span></span><span>ANSH<span class="brand-light"> ARCADE</span></span></a><span>© 2026 ANSH ARCADE · CREATED BY ANSH PANDEY</span><a href="#games">BACK TO TOP ↑</a></footer>
+
+  <div class="game-modal" id="gameModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <section class="game-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="game-window-head"><div><span class="modal-kicker">ANSH ARCADE / NOW PLAYING</span><h2 id="modalTitle">Snake Game</h2></div><div class="window-actions"><button class="small-btn" id="restartGame">↻ Restart</button><button class="close-btn" id="closeGame" aria-label="Close game">×</button></div></header>
+      <div class="game-toolbar"><div class="score-box"><span id="scoreLabel">SCORE</span><b id="gameScore">000</b></div><div class="game-status" id="gameStatus">READY WHEN YOU ARE</div><div class="score-box best-box"><span>BEST</span><b id="bestScore">000</b></div></div>
+      <div class="game-stage" id="gameStage"><div class="game-intro" id="gameIntro"><div class="intro-icon" id="introIcon">✦</div><h3 id="introTitle">Ready to play?</h3><p id="introText">Press start when you're ready.</p><button class="primary-btn start-btn" id="startGame">Start game <span>→</span></button></div><canvas id="gameCanvas" width="640" height="440" aria-label="Game play area"></canvas><iframe id="ticTacToeFrame" class="tic-tac-toe-frame" title="ANSH TIC TAC TOE" src="about:blank" hidden></iframe><div class="memory-board" id="memoryBoard" hidden></div><div class="puzzle-board" id="puzzleBoard" hidden></div><div class="game-overlay" id="gameOverlay" hidden><div><span id="overlayIcon">✦</span><h3 id="overlayTitle">Game over</h3><p id="overlayText">Try again?</p><button class="primary-btn" id="playAgain">Play again <span>↻</span></button></div></div></div>
+      <div class="game-window-foot"><span id="gameInstructions">Use arrow keys or WASD to move.</span><div class="mobile-controls" id="mobileControls"><button data-dir="up">↑</button><div><button data-dir="left">←</button><button data-dir="down">↓</button><button data-dir="right">→</button></div></div><span class="esc-hint">ESC TO EXIT</span></div>
+    </section>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
